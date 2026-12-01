@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Takes one clock input signal, and two constant high signals and counts up.
 
 ## How to test
 
-Explain how to use your project
+Have a clock signal to the first input, and have a high signal for the other two inputs and test if it counts up.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+button, LED
