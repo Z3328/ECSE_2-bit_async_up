@@ -17,8 +17,8 @@ project:
 pinout:
   # Inputs
   ui[0]: "Clk"
-  ui[1]: "A"
-  ui[2]: "B"
+  ui[1]: "JK1"
+  ui[2]: "JK2"
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
